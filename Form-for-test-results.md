@@ -1,7 +1,7 @@
 # Locust test results
 
 
-## Version INFO
+# Version INFO
 
 Locust version:
 
@@ -19,15 +19,15 @@ IO Version:
 
 Database name and version:
 
-### Enviroment specification
+## Enviroment specification
 _Wich servers, components etc are running and where? Local? Cloud?_
 
 
-### Test machine specification
+## Test machine specification
 
 _Masters/Slaves? How many machines are penetrating tested enviroment?_
 
-### Test Specification
+# Test Specification
 
 Users simulated:
 
@@ -35,7 +35,7 @@ Hatch rate:
 
 Requests/second:
 
-## Results
+# Results
 
 Failures:
 
