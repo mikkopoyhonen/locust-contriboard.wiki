@@ -49,5 +49,11 @@ Failures %:
 
 First three (3) failed requests:
 
+RPS @ moment of impact:
+
+Users @ moment of impact:
+
+
+
 
 
