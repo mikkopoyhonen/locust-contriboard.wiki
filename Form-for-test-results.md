@@ -19,11 +19,11 @@ IO Version:
 
 Database name and version:
 
-## Enviroment specification
+# Enviroment specification
 _Wich servers, components etc are running and where? Local? Cloud?_
 
 
-## Test machine specification
+# Test machine specification
 
 _Masters/Slaves? How many machines are penetrating tested enviroment?_
 
@@ -43,7 +43,7 @@ Total requests:
 
 Failures %:
 
-### Failures 
+# Failures 
 
 First three (3) failed requests:
 
