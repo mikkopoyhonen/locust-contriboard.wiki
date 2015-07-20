@@ -1,6 +1,5 @@
-# Test Results
+# Locust test results
 
-Form for locust test results
 
 ## Version INFO
 
@@ -11,9 +10,13 @@ Script repository:
 
 ### Tested product
 Name:
+
 API Version:
+
 Client Version:
+
 IO Version:
+
 Database name and version:
 
 ### Enviroment specification
