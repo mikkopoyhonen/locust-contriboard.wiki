@@ -23,6 +23,29 @@ Database name and version:
 _Wich servers, components etc are running and where? Local? Cloud?_
 
 
+### Test machine specification
+
+_Masters/Slaves? How many machines are penetrating tested enviroment?_
+
+### Test Specification
+
+Users simulated:
+
+Hatch rate:
+
+Requests/second:
+
+## Results
+
+Failures:
+
+Total requests:
+
+Failures %:
+
+### Failures 
+
+First three (3) failed requests:
 
 
 
