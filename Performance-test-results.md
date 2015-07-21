@@ -47,9 +47,11 @@ Total requests:
 
 Failures %:
 
-# Failures 
+# Failures
+ 
+Last success request:
 
-First three (3) failed requests:
+First failed request:
 
 RPS @ moment of impact:
 
