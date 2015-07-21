@@ -39,6 +39,8 @@ Requests/second:
 
 # Results
 
+Durability:
+
 Failures:
 
 Total requests:
@@ -47,7 +49,7 @@ Failures %:
 
 # Failures 
 
-### First three (3) failed requests:
+First three (3) failed requests:
 
 RPS @ moment of impact:
 
