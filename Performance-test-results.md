@@ -45,6 +45,10 @@ Failures:
 
 Total requests:
 
+Max users without failures:
+
+
+
 Failures %:
 
 # Failures
@@ -56,6 +60,7 @@ First failed request:
 RPS @ moment of impact:
 
 Users @ moment of impact:
+
 
 
 
